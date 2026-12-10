@@ -1,0 +1,118 @@
+{
+  "total_docs": 680,
+  "full_articles": 480,
+  "rss_headlines": 200,
+  "k_selected": 5,
+  "clusters": [
+    {
+      "cluster": "C0",
+      "theme_label": "Digital finance market growth & partnerships",
+      "docs": 198,
+      "share_pct": 29.1,
+      "top_terms": [
+        "digital",
+        "business",
+        "not",
+        "service",
+        "financial",
+        "sector",
+        "africa",
+        "growth"
+      ]
+    },
+    {
+      "cluster": "C2",
+      "theme_label": "Airtel Money & telecom customer services",
+      "docs": 179,
+      "share_pct": 26.3,
+      "top_terms": [
+        "airtel",
+        "airtel money",
+        "service",
+        "customer",
+        "digital",
+        "partnership",
+        "financial",
+        "payment"
+      ]
+    },
+    {
+      "cluster": "C3",
+      "theme_label": "Fraud, policing, agent charges & regulation",
+      "docs": 162,
+      "share_pct": 23.8,
+      "top_terms": [
+        "police",
+        "bank",
+        "not",
+        "account",
+        "transaction",
+        "telecom",
+        "service",
+        "agent"
+      ]
+    },
+    {
+      "cluster": "C1",
+      "theme_label": "MTN MoMo merchant & campaign launches",
+      "docs": 82,
+      "share_pct": 12.1,
+      "top_terms": [
+        "mtn momo",
+        "momo",
+        "mtn",
+        "momo launch",
+        "launch",
+        "campaign",
+        "payment",
+        "mtn mobile"
+      ]
+    },
+    {
+      "cluster": "C4",
+      "theme_label": "Bank-led financial inclusion & refugee outreach",
+      "docs": 59,
+      "share_pct": 8.7,
+      "top_terms": [
+        "financial inclusion",
+        "inclusion",
+        "financial",
+        "bank",
+        "equity bank",
+        "boost financial",
+        "centenary",
+        "refugee"
+      ]
+    }
+  ],
+  "theme_linkage": [
+    {
+      "theme": "Regulation, trust, and KYC/ID",
+      "media_docs": 404,
+      "media_share_pct": 59.4,
+      "findex_barrier": "Lack documentation (52.53%)",
+      "findex_share_pct": 52.53
+    },
+    {
+      "theme": "Fees, taxes, and cost",
+      "media_docs": 327,
+      "media_share_pct": 48.1,
+      "findex_barrier": "Too expensive (34.72%)",
+      "findex_share_pct": 34.72
+    },
+    {
+      "theme": "Fraud, scams, and PIN security",
+      "media_docs": 312,
+      "media_share_pct": 45.9,
+      "findex_barrier": "Worried about security (31.16%)",
+      "findex_share_pct": 31.16
+    },
+    {
+      "theme": "Agent reach and network access",
+      "media_docs": 289,
+      "media_share_pct": 42.5,
+      "findex_barrier": "Too far (34.17%)",
+      "findex_share_pct": 34.17
+    }
+  ]
+}
