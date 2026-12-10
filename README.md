@@ -1,6 +1,7 @@
 # Financial Inclusion in Uganda
 
-DSC8203 Data Science Lifecycle examination project ? MSc Data Science, Year 1 ? B38630 and B38626
+DSC8203 Data Science Lifecycle examination project 
+B38630 and B38626
 
 We use the World Bank?s 2024 Global Findex survey to study which adults in Uganda are financially excluded. In this project, exclusion means having neither a financial institution account nor a mobile money account. The analysis is intended to help the Bank of Uganda, the Ministry of Finance, Planning and Economic Development, and payment providers plan outreach.
 
