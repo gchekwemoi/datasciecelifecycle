@@ -1,0 +1,27 @@
+# Environment and credentials
+.env
+*.env
+*.key
+*.pem
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw downloaded archives cached locally
+Supporting files/raw_downloads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and fitted models are distributed separately
+/B38630_B38626_raw.csv
+/B38630_B38626_clean.csv
+/B38630_B38626_text.csv
+/B38630_B38626_*model.pkl
